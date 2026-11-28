@@ -5,12 +5,14 @@ on:
     paths:
       - "**/*.md"
       - ".github/workflows/markdown-lint.yml"
+      - ".markdownlint.jsonc"
   push:
     branches:
       - main
     paths:
       - "**/*.md"
       - ".github/workflows/markdown-lint.yml"
+      - ".markdownlint.jsonc"
 
 permissions:
   contents: read

@@ -1,0 +1,7 @@
+// markdownlint settings for this repository (read by markdownlint-cli2 in CI).
+// MD013 (line length) is off. The prose in this repository is not hard-wrapped,
+// and 143 lines in older files went past the 80-column limit. All other rules stay on.
+{
+  "default": true,
+  "MD013": false
+}
