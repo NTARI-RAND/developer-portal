@@ -128,15 +128,17 @@ Split commits when:
 
 ## Amend and Squash Guidance
 
-Amending commits is acceptable on a local or personal branch. Once review has
-started, avoid rewriting history unless it improves reviewability or a
-maintainer asks for cleanup.
+NTARI-RAND repositories merge pull requests with merge commits only, so every
+commit in a pull request reaches the default branch unchanged. Write each commit
+as part of the permanent record.
 
-Squashing may be appropriate when:
+Amending or squashing commits is acceptable on your own branch before review
+starts, for example to fold fixup commits into the change they correct. Once
+review has started, avoid rewriting history unless a maintainer asks for
+cleanup. Add a follow-up commit instead.
 
-- A pull request has many fixup commits.
-- The final history should show one logical change.
-- The repository uses squash merges by default.
+Maintainers do not squash or rebase a pull request when they merge it. Both
+methods replace the contributor's signed commits with new, unsigned ones.
 
 ## Related Chapters
 

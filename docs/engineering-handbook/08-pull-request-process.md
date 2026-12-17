@@ -138,7 +138,10 @@ A maintainer should merge only when:
 - Required checks pass or an exception is documented.
 - The change matches the pull request description.
 - Follow-up work is captured.
-- The merge method matches repository policy.
+
+Merge with a merge commit. It keeps the contributor's commits, their IDs, and
+their signatures. Squash and rebase merges are turned off in all NTARI-RAND
+repositories.
 
 ## Closing Pull Requests
 

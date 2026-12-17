@@ -64,18 +64,20 @@ Poor branch scope:
 
 ## Keeping a Branch Current
 
-Before opening a pull request, update your local default branch and rebase or
-merge as appropriate for the repository.
+Before opening a pull request, and whenever your branch falls behind, merge the
+default branch into it.
 
 ```bash
 git checkout main
 git pull --ff-only
 git checkout docs/add-review-guidance
-git rebase main
+git merge main
 ```
 
-If rebasing would be confusing for shared branches, ask a maintainer before
-rewriting history.
+Do not rebase a branch after review begins or while others use it. Rebasing
+replaces your commits with new ones, so review comments and links that point to
+the old commits no longer match. NTARI-RAND repositories merge with merge
+commits, so a branch does not need a straight history.
 
 ## Force Push Guidance
 
@@ -85,7 +87,7 @@ Allowed:
 
 - Updating your own branch before review begins.
 - Cleaning commit history when maintainers request it.
-- Resolving rebase conflicts on a branch you own.
+- Adding a missing `Signed-off-by` line to your own commits.
 
 Avoid:
 
@@ -111,6 +113,8 @@ Recommended protections include:
 - Require status checks for linting, tests, and link checks.
 - Require branches to be up to date before merge when appropriate.
 - Restrict direct pushes to the default branch.
+- Allow merge commits only. Turn off squash and rebase merges, and do not
+  require a linear history.
 - Include administrators unless an operational exception is documented.
 
 ## Branch Lifecycle
