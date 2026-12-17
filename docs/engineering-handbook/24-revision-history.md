@@ -74,6 +74,7 @@ pull request or commit that introduced the change.
 | Date | Version or reference | Change | Reason | Owner |
 | --- | --- | --- | --- | --- |
 | 2026-08-05 | Initial COSDS handbook authoring | Authored governance and onboarding chapters. | Establish production-ready COSDS engineering governance. | NTARI maintainers |
+| 2026-12-17 | [Settings log](https://github.com/NTARI-RAND/governance-registry/issues/5) | Made merge commits the only merge method in chapters 06, 07, and 08. | Squash and rebase replace signed commits with unsigned ones. | NTARI maintainers |
 
 ## Change Review Checklist
 
