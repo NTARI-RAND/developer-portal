@@ -1,0 +1,33 @@
+# Blocks a merge when a pull request would add a password, a token or a private key.
+#
+# It uses pull_request_target on purpose. The check then runs from the main
+# branch, so a pull request cannot change its own check, and it also runs for
+# forks. That is safe only while these three things stay true:
+#   - the pull request is downloaded as data; nothing in it is checked out, installed or run
+#   - the token can only read
+#   - no secret is given to this workflow
+name: Key check
+
+on:
+  pull_request_target:
+    # "labeled" lets a maintainer start the check on a pull request that was already open.
+    types: [opened, reopened, synchronize, ready_for_review, labeled]
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  key-check:
+    name: key-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the check from this portal's main branch
+        run: git clone --quiet --depth 1 --branch main https://github.com/NTARI-RAND/developer-portal.git "$RUNNER_TEMP/portal"
+      - name: Look for keys in the pull request
+        env:
+          REPO: ${{ github.event.repository.name }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          COMMIT: ${{ github.event.pull_request.head.sha }}
+        run: python3 -I "$RUNNER_TEMP/portal/scripts/key-check/check-keys.py" --pr "$REPO" "$NUMBER@$COMMIT"
