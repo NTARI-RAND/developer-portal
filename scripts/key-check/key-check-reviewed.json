@@ -1,0 +1,13 @@
+{
+ "about": "SHA-256 of values that check-keys.py finds and a person has reviewed. They do not block a merge. Add a line only after checking that the key is dead or is not a key.",
+ "reviewed": {
+  "512029668ac26b01cbb2ce469b8ce6ee0788ef4009c9545518602f66d0517a08": "dead or test key, reviewed 2026-08-11",
+  "f1a761a24d1bdb4b02685a106d289fe724e002f96cd251be48c88c7f2f9b6a3e": "dead or test key, reviewed 2026-08-11",
+  "46b7716390dfc5ee9656b1d8eba606ee9ea5fe20c03a975bc17c8e20e8d1e5fa": "dead or test key, reviewed 2026-08-11",
+  "1d231990079f103a6123447df72946bc9766ddee0b75d8be088546e02433665f": "dead or test key, reviewed 2026-08-11",
+  "475dccc936808076670b28679fe56396f00ea5920483c53e82acf263bd865ec8": "not a key: a code name in a library, reviewed 2026-12-30",
+  "2d5502d386fcb6311a546b71fb3ddd73d8b9bc18578de7c92732db072d766bbb": "not a key: a code name in a library, reviewed 2026-12-30",
+  "ab673544b54af76439bf4b0f8275979e5ad22f64bff5d4d2404404b5286913c1": "not a key: a code name in a library, reviewed 2026-12-30",
+  "3bf8a9b4bb1faba1190984d32744db7e5603f8ef7e19c55716b9393bf108c3ab": "not a key: a code name in a library, reviewed 2026-12-30"
+ }
+}
