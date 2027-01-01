@@ -32,4 +32,4 @@ jobs:
         run: python -m pip install --upgrade codespell
 
       - name: Run codespell
-        run: codespell --skip=".git" --ignore-words-list="NTARI,JFA"
+        run: codespell --skip=".git,*.ar.md,*.es.md,*.fr.md,*.hi.md,*.pt.md,*.tok.md,*.zh.md" --ignore-words-list="NTARI,JFA"
